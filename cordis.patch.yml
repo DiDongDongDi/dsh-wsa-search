@@ -1,0 +1,9 @@
+- insert:
+    - id: tencent-wsa
+      name: dsh-wsa-search
+      config: {}
+
+- id: web
+  config:
+    searchProvider: tencent-wsa
+    fetchProvider: http

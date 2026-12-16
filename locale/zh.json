@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "元宝搜索",
+    "description": "用服务 API KEY 方式调用腾讯云元宝搜索 SearchPro，作为网页搜索提供方。按量后付费、按千次调用计费，需要在 DSH 启动环境里配置 WSA_API_KEY。"
+  }
+}

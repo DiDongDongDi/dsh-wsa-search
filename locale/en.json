@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Yuanbao search",
+    "description": "Uses Tencent Cloud Yuanbao Search (SearchPro) through the service API KEY mode as a web search provider. Pay-as-you-go, billed per 1,000 calls; needs WSA_API_KEY in the DSH environment."
+  }
+}
